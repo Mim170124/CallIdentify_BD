@@ -1,0 +1,4 @@
+target/
+*.class
+createdFiles.lst
+inputFiles.list
