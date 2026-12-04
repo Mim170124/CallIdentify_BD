@@ -1,4 +1,7 @@
 target/
-*.class
-createdFiles.lst
-inputFiles.list
+*.db
+*.db-shm
+*.db-wal
+.env
+.idea/
+.vscode/
