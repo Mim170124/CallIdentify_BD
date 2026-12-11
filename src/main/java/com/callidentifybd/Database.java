@@ -419,8 +419,8 @@ System.out.println("DEBUG - Normalized Phone: " + normalizedPhone);
             {"Md.Abid Ullah Muhib", "+8801859172800"},
             {"Esrat jahan", "+8801610625327"},
             {"Tarmin Akther", "+8801776226670"},
-            {"Mayesha", "+8801310319141"}
-            {"Masuma", "+8801947998739"}
+            {"Mayesha", "+8801310319141"},
+            {"Masuma", "+8801947998739"},
         };
 
         String sql =
